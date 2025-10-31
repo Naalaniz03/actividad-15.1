@@ -1,0 +1,12 @@
+.rotador{
+  max-width: 520px;
+  border: 2px solid #dc3545;
+  border-radius: .4rem;
+  padding: .5rem .75rem;
+  background: #fff;
+  text-align: center;
+  font-weight: 600;
+}
+.card-texto .card-body{
+  background:#f3f5f7;
+}
